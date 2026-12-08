@@ -80,6 +80,6 @@ Estudiante de **Ingeniería de Sistemas (UFPS)** y Tecnólogo en **Análisis y D
 
 ### 📫 Contacto
 
-- 💼 **LinkedIn:** [linkedin.com/in/TU-USUARIO-LINKEDIN](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN)
+- 💼 **LinkedIn:** www.linkedin.com/in/eli-saul-alvarez-contreras-599558449
 - 📧 **Correo:** [saul-alvarez-2009@outlook.com](mailto:saul-alvarez-2009@outlook.com)
 - 🌐 **Portafolio / Organización:** Engrane Labs — Desarrollo de Software & Automatización IA
