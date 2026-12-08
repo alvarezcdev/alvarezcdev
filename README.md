@@ -3,7 +3,7 @@
 # Hola, soy Eli Saúl Álvarez Contreras 👋
 ### Desarrollador de Software | Automatización & IA | Ciberseguridad & Sistemas de Baja Latencia
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]www.linkedin.com/in/eli-saul-alvarez-contreras-599558449
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/eli-saul-alvarez-contreras-599558449)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alvarezcdev)
 [![Email](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:saul-alvarez-2009@outlook.com)
 [![Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)](https://archlinux.org/)
