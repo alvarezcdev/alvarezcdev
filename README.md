@@ -70,10 +70,6 @@ Estudiante de **Ingeniería de Sistemas (UFPS)** y Tecnólogo en **Análisis y D
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=alvarezcdev&theme=tokyonight&hide_border=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alvarezcdev&layout=compact&theme=tokyonight&hide_border=true)
-
-![Actividad Semanal y Mensual](https://github-readme-activity-graph.vercel.app/graph?username=alvarezcdev&theme=tokyo-night&hide_border=true&area=true)
-
 </div>
 
 ---
